@@ -47,7 +47,8 @@
     "hintsUsed": "Verwendete Hinweise",
     "hintLabel": "💡 Hinweis:",
     "correctFeedback": "🎉 Richtig! Du hast den Code geknackt!",
-    "incorrectFeedback": "❌ Falsch! {{attempts}} Versuch{{plural}} verbleibend.",
+    "incorrectFeedback_one": "❌ Falsch! {{count}} Versuch verbleibend.",
+    "incorrectFeedback_other": "❌ Falsch! {{count}} Versuche verbleibend.",
     "noAttemptsLeft": "❌ Keine Versuche mehr übrig!"
   },
   "success": {
