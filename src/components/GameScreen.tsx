@@ -112,10 +112,7 @@ const GameScreen: React.FC<GameScreenProps> = ({
         setIsGameActive(false);
         setTimeout(() => onFailure(), 1500);
       } else {
-        setFeedback(t('game.incorrectFeedback', { 
-          attempts: newAttempts, 
-          plural: newAttempts !== 1 ? 'e' : '' 
-        }));
+        setFeedback(t('game.incorrectFeedback', { count: newAttempts }));
       }
       setGuess('');
     }

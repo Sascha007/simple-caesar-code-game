@@ -47,7 +47,8 @@
     "hintsUsed": "Hints Used",
     "hintLabel": "💡 Hint:",
     "correctFeedback": "🎉 Correct! You cracked the code!",
-    "incorrectFeedback": "❌ Incorrect! {{attempts}} attempt{{plural}} remaining.",
+    "incorrectFeedback_one": "❌ Incorrect! {{count}} attempt remaining.",
+    "incorrectFeedback_other": "❌ Incorrect! {{count}} attempts remaining.",
     "noAttemptsLeft": "❌ No attempts left!"
   },
   "success": {
